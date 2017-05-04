@@ -1,4 +1,4 @@
-## Bem vindo ao Guia de Estilo InfoJr UFBA
+## Bem vindo ao Guia de Estilo EcompJr UEFS
 
 1. [REGRAS GERAIS](https://github.com/EcompJr/Guia-de-estilo-EcompJr/wiki/1.-REGRAS-GERAIS)
 
