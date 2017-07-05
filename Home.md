@@ -8,3 +8,4 @@
 
 4. [PADRONIZAÇÃO DE PASTAS](https://github.com/EcompJr/Guia-de-estilo-EcompJr/wiki/4.-PADRONIZA%C3%87%C3%83O-DE-PASTAS)
 
+5. [GITHUB](https://github.com/EcompJr/Guia-de-estilo-EcompJr/wiki/5.-GITHUB)
